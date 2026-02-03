@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-02T18:09:58 IST" name="Suite" finished-at="2026-02-02T18:10:24 IST" duration-ms="26100">
+    <groups>
+      <group name="Master">
+        <method signature="T001_AccountRegistration.verifyRegistration()[pri:0, instance:testCases.T001_AccountRegistration@6bb2d00b]" name="verifyRegistration" class="testCases.T001_AccountRegistration"/>
+        <method signature="T002_LoginTest.verifyLogin()[pri:0, instance:testCases.T002_LoginTest@319bc845]" name="verifyLogin" class="testCases.T002_LoginTest"/>
+        <method signature="T001_AccountRegistration.verifyRegistration()[pri:0, instance:testCases.T001_AccountRegistration@5c530d1e]" name="verifyRegistration" class="testCases.T001_AccountRegistration"/>
+        <method signature="T002_LoginTest.verifyLogin()[pri:0, instance:testCases.T002_LoginTest@6c25e6c4]" name="verifyLogin" class="testCases.T002_LoginTest"/>
+      </group> <!-- Master -->
+      <group name="Sanity">
+        <method signature="T001_AccountRegistration.verifyRegistration()[pri:0, instance:testCases.T001_AccountRegistration@6bb2d00b]" name="verifyRegistration" class="testCases.T001_AccountRegistration"/>
+        <method signature="T001_AccountRegistration.verifyRegistration()[pri:0, instance:testCases.T001_AccountRegistration@5c530d1e]" name="verifyRegistration" class="testCases.T001_AccountRegistration"/>
+      </group> <!-- Sanity -->
+      <group name="Regression">
+        <method signature="T002_LoginTest.verifyLogin()[pri:0, instance:testCases.T002_LoginTest@319bc845]" name="verifyLogin" class="testCases.T002_LoginTest"/>
+        <method signature="T002_LoginTest.verifyLogin()[pri:0, instance:testCases.T002_LoginTest@6c25e6c4]" name="verifyLogin" class="testCases.T002_LoginTest"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2026-02-02T18:09:58 IST" name="linux-chrome" finished-at="2026-02-02T18:10:10 IST" duration-ms="11739">
+      <class name="testCases.T001_AccountRegistration">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.T001_AccountRegistration@6bb2d00b]" started-at="2026-02-02T18:09:59 IST" name="setup" finished-at="2026-02-02T18:10:01 IST" duration-ms="2054" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRegistration()[pri:0, instance:testCases.T001_AccountRegistration@6bb2d00b]" started-at="2026-02-02T18:10:01 IST" name="verifyRegistration" finished-at="2026-02-02T18:10:07 IST" duration-ms="6234" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegistration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.T001_AccountRegistration@6bb2d00b]" started-at="2026-02-02T18:10:07 IST" name="tearDown" finished-at="2026-02-02T18:10:07 IST" duration-ms="88" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.T001_AccountRegistration -->
+      <class name="testCases.T002_LoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.T002_LoginTest@319bc845]" started-at="2026-02-02T18:10:07 IST" name="setup" finished-at="2026-02-02T18:10:08 IST" duration-ms="1388" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLogin()[pri:0, instance:testCases.T002_LoginTest@319bc845]" started-at="2026-02-02T18:10:08 IST" name="verifyLogin" finished-at="2026-02-02T18:10:10 IST" duration-ms="1554" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.T002_LoginTest@319bc845]" started-at="2026-02-02T18:10:10 IST" name="tearDown" finished-at="2026-02-02T18:10:10 IST" duration-ms="83" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.T002_LoginTest -->
+    </test> <!-- linux-chrome -->
+    <test started-at="2026-02-02T18:10:12 IST" name="linux-firefox" finished-at="2026-02-02T18:10:24 IST" duration-ms="12701">
+      <class name="testCases.T001_AccountRegistration">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.T001_AccountRegistration@5c530d1e]" started-at="2026-02-02T18:10:12 IST" name="setup" finished-at="2026-02-02T18:10:15 IST" duration-ms="3595" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRegistration()[pri:0, instance:testCases.T001_AccountRegistration@5c530d1e]" started-at="2026-02-02T18:10:15 IST" name="verifyRegistration" finished-at="2026-02-02T18:10:18 IST" duration-ms="2756" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegistration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.T001_AccountRegistration@5c530d1e]" started-at="2026-02-02T18:10:18 IST" name="tearDown" finished-at="2026-02-02T18:10:19 IST" duration-ms="769" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.T001_AccountRegistration -->
+      <class name="testCases.T002_LoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.T002_LoginTest@6c25e6c4]" started-at="2026-02-02T18:10:19 IST" name="setup" finished-at="2026-02-02T18:10:22 IST" duration-ms="3200" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLogin()[pri:0, instance:testCases.T002_LoginTest@6c25e6c4]" started-at="2026-02-02T18:10:22 IST" name="verifyLogin" finished-at="2026-02-02T18:10:24 IST" duration-ms="1575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.T002_LoginTest@6c25e6c4]" started-at="2026-02-02T18:10:24 IST" name="tearDown" finished-at="2026-02-02T18:10:24 IST" duration-ms="798" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.T002_LoginTest -->
+    </test> <!-- linux-firefox -->
+  </suite> <!-- Suite -->
+</testng-results>
